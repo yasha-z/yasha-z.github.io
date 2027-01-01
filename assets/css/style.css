@@ -183,20 +183,6 @@ h3 {
   margin-top: 1.25rem;
 }
 
-.featured {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  align-items: center;
-  gap: 1.75rem;
-}
-
-.featured img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-
 /* Experience */
 .job {
   display: grid;
@@ -252,7 +238,6 @@ footer.wrap {
     margin-top: 3.25rem;
   }
 
-  .featured,
   .job,
   dl {
     grid-template-columns: 1fr;

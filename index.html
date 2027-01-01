@@ -1,324 +1,211 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yasha Ali -Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yasha Ali | Software Developer</title>
+  <meta name="description" content="Yasha Ali is a software developer in Karachi working with .NET 8, C#, Angular, SQL Server and MySQL, with a background in machine learning and AR.">
+  <meta property="og:title" content="Yasha Ali | Software Developer">
+  <meta property="og:description" content=".NET 8, C#, Angular and SQL, with a background in machine learning and AR.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yasha-z.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232dd4bf'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='700' text-anchor='middle' fill='%230f172a'%3EY%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
-  <canvas id="matrix"></canvas>
-
-  <header>
-    <h1 class="glitch" data-text="YASHA">YASHA</h1>
-    <p>AI/ML Enthusiast | AR Developer | Web Developer</p>
-    <nav aria-label="Primary Navigation">
-      <a href="#about" tabindex="0">ABOUT</a>
-      <a href="#skills" tabindex="0">SKILLS</a>
-      <a href="#projects" tabindex="0">PROJECTS</a>
-      <a href="#contact" tabindex="0">CONTACT</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="#top">Yasha Ali</a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="about" tabindex="0" aria-label="About Me Section">
-      <h2>ABOUT ME</h2>
-      <p>Hi, I'm Yasha! a Computer Science undergraduate exploring Artificial Intelligence/Machine Learning, Web Development and Augmented Reality (AR). I'm all about coding for fun and coming up with creative, out-of-the-box projects, from smart little hacks to intelligent tools that actually help people.</p>
-      <p style="margin-top: 1rem;">I also teach Tech courses to students globally, which helps in sharpening my technical expertise.</p>
+  <main class="wrap" id="top">
+    <section class="intro">
+      <p class="role">Software Developer, .NET &amp; Angular</p>
+      <h1>Hi, I'm Yasha. I build full-stack web applications.</h1>
+      <p>I'm a Computer Science graduate from NED University in Karachi. I work with .NET 8, C#, Angular, SQL Server and MySQL, and I also have a background in machine learning and augmented reality.</p>
+      <div class="links">
+        <a class="btn" href="mailto:yasha.ali14@gmail.com">Email me</a>
+        <a class="btn btn-outline" href="https://github.com/yasha-z">GitHub</a>
+        <a class="btn btn-outline" href="https://linkedin.com/in/yasha-ali-6295a7255">LinkedIn</a>
+      </div>
     </section>
 
-    <section id="skills" tabindex="0" aria-label="Skills Section">
-      <h2>SKILLS</h2>
-      <ul aria-label="Skills list">
-        <li>Machine Learning</li>
-        <li>TensorFlow</li>
-        <li>Computer Vision</li>
-        <li>Python</li>
-        <li>AR Development</li>
-        <li>Unity3D</li>
-        <li>WebXR</li>
-        <li>Web Development</li>
-        <li>C/C++/C#</li>
-        <li>PyTorch</li>
-        <li>Flask</li>
-        <li>Streamlit</li>
-        <li>ARCore</li>
-        <li>Deep Learning</li>
-        <li>Git/GitHub</li>
-      </ul>
-    </section>
+    <section id="projects">
+      <h2>Projects</h2>
 
-    <section id="projects" tabindex="0" aria-label="Projects Section">
-      <h2>PROJECTS</h2>
-      <div class="project-list" role="list">
-        <article class="project-card" tabindex="0" role="listitem">
+      <article class="card featured">
+        <img src="assets/img/parking-dashboard.png" width="1184" height="872" alt="Parking dashboard showing free and occupied spots on two floors">
+        <div>
+          <h3>Parking Lot Management System</h3>
+          <p>A web app for parking staff. It assigns a suitable spot to each vehicle, tracks it with a ticket, and calculates the fee on exit.</p>
+          <ul>
+            <li>Live floor map, parking, exit with receipt, and searchable history</li>
+            <li>JWT login with hashed passwords</li>
+            <li>Hourly, daily and flat fees using the Strategy pattern</li>
+          </ul>
+          <p class="tech">.NET 8 &middot; C# &middot; EF Core &middot; MySQL &middot; Angular 19</p>
+          <div class="links">
+            <a href="https://github.com/yasha-z/OnlineParkingLotSystem">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Neuromate</h3>
+          <p class="note">Final year project. I worked on the AI models and the frontend.</p>
+          <p>A support system for dementia patients and their caregivers, with face recognition, emotion detection and speech-to-text in separate patient and caregiver apps.</p>
+          <p class="tech">React Native &middot; Machine learning</p>
+        </article>
+
+        <article class="card">
           <h3>Hostel Management System</h3>
-          <p>Full-stack solution for hostel administration with room allocation, Gatepass system, student records, billing, and maintenance tracking.</p>
-          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Hostel Management System project">VIEW PROJECT</a>
+          <p class="note">Team project</p>
+          <p>A full-stack platform for gatepass requests, room allocation, meal tracking, billing and complaints, with a chatbot for common student questions.</p>
+          <p class="tech">React &middot; Flask &middot; SQL &middot; Bootstrap</p>
         </article>
 
-        <article class="project-card" tabindex="0" role="listitem">
-          <h3>Study Guardian App</h3>
-          <p>An AI-powered productivity app designed for student focus and motivation. Includes real-time distraction detection using computer vision, task management, Pomodoro timer, motivational prompts, and smart break suggestions.</p>
-          <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_a-while-back-i-shared-the-first-version-activity-7330634734466691072-z0K8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD7p6MEB07oikGhKDS3Wvlm-LMLbVVrVpVI" target="_blank" rel="noopener noreferrer" aria-label="View Study Guardian App project">VIEW PROJECT</a>
+        <article class="card">
+          <h3>Study Guardian</h3>
+          <p class="note">Team project</p>
+          <p>A study app that uses computer vision to notice when a student is distracted, with a Pomodoro timer, tasks and break suggestions.</p>
+          <p class="tech">Python &middot; Computer vision</p>
+          <div class="links">
+            <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_a-while-back-i-shared-the-first-version-activity-7330634734466691072-z0K8">Demo post</a>
+            <a href="https://github.com/HadiyaKashif/AIES-CCP-Project">Source code</a>
+          </div>
         </article>
 
-        <article class="project-card" tabindex="0" role="listitem">
+        <article class="card">
           <h3>Face Recognition Web App</h3>
-          <p>Streamlit and TensorFlow-powered application that identifies and classifies faces using a custom-trained CNN model.</p>
-          <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_ai-machinelearning-lookmaxxing-activity-7324922588902641665-l7In?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD7p6MEB07oikGhKDS3Wvlm-LMLbVVrVpVI" target="_blank" rel="noopener noreferrer" aria-label="View Face Recognition Web App project">VIEW PROJECT</a>
+          <p>Identifies known and unknown faces using a custom-trained CNN model.</p>
+          <p class="tech">Python &middot; TensorFlow &middot; Streamlit</p>
+          <div class="links">
+            <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_ai-machinelearning-lookmaxxing-activity-7324922588902641665-l7In">Demo post</a>
+            <a href="https://github.com/yasha-z/Face-identifier">Source code</a>
+          </div>
         </article>
 
-        <article class="project-card" tabindex="0" role="listitem">
-          <h3>Mental Health App</h3>
-          <p>A C++-based stress-relief app that blends mental wellness activities with core data structures. It features a piano, journaling, color-matching, painting, and balloon-popping games</p>
-          <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_dsaproject-mentalhealth-innovation-activity-7175243658718232576-z4Mt?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD7p6MEB07oikGhKDS3Wvlm-LMLbVVrVpVI" target="_blank" rel="noopener noreferrer" aria-label="View Mental Health App project">VIEW PROJECT</a>
-        </article>
-
-        <article class="project-card" tabindex="0" role="listitem">
+        <article class="card">
           <h3>AR Business Card</h3>
-          <p>An interactive AR experience built with Unity, Vuforia, and C#. Features a personalized avatar and clickable buttons linking to social profiles, blending physical cards with digital networking.</p>
-          <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_take-a-look-at-one-of-my-ar-applications-activity-7107832888389218305-FGAQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD7p6MEB07oikGhKDS3Wvlm-LMLbVVrVpVI" target="_blank" rel="noopener noreferrer" aria-label="View AR Billboard project">VIEW PROJECT</a>
+          <p>An interactive business card with a 3D avatar and buttons that open social profiles when viewed through a phone.</p>
+          <p class="tech">Unity &middot; Vuforia &middot; C#</p>
+          <div class="links">
+            <a href="https://www.linkedin.com/posts/yasha-ali-6295a7255_take-a-look-at-one-of-my-ar-applications-activity-7107832888389218305-FGAQ">Demo post</a>
+          </div>
         </article>
 
-        <article class="project-card" tabindex="0" role="listitem">
-          <h3>AR Billboard</h3>
-          <p>An augmented reality app created using Unity, Vuforia, and C#. This project brings static billboards to life by overlaying interactive 3D content, videos, and animations when viewed through a mobile device</p>
-          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View AR Billboard">VIEW PROJECT</a>
-        </article>
-
-        <article class="project-card" tabindex="0" role="listitem">
+        <article class="card">
           <h3>AR Jewellery App</h3>
-          <p>Augmented reality application that lets users place and visualize furniture in their space before purchasing.</p>
-          <a href="https://www.linkedin.com/your-duplicate-ar-jewellery-video" target="_blank" rel="noopener noreferrer" aria-label="View AR Jewellery App project">VIEW PROJECT</a>
+          <p>A virtual try-on app that uses real-time face tracking to fit 3D jewellery on the user.</p>
+          <p class="tech">Unity &middot; AR Foundation &middot; C#</p>
         </article>
       </div>
     </section>
 
-    <!-- <section id="gaming" tabindex="0" aria-label="Gaming Section">
-      <h2>GAMING</h2>
-      <div class="gaming-container">
-        <div class="game-stats">
-          <h3 class="glitch" data-text="PLAYER STATS">PLAYER STATS</h3>
-          <ul class="stat-bars">
-            <li>
-              <span class="stat-name">Coding</span>
-              <div class="stat-bar-container">
-                <div class="stat-bar" style="width: 92%"></div>
-              </div>
-              <span class="stat-value">92/100</span>
-            </li>
-            <li>
-              <span class="stat-name">Problem Solving</span>
-              <div class="stat-bar-container">
-                <div class="stat-bar" style="width: 88%"></div>
-              </div>
-              <span class="stat-value">88/100</span>
-            </li>
-            <li>
-              <span class="stat-name">Game Development</span>
-              <div class="stat-bar-container">
-                <div class="stat-bar" style="width: 85%"></div>
-              </div>
-              <span class="stat-value">85/100</span>
-            </li>
-            <li>
-              <span class="stat-name">3D Modeling</span>
-              <div class="stat-bar-container">
-                <div class="stat-bar" style="width: 78%"></div>
-              </div>
-              <span class="stat-value">78/100</span>
-            </li>
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <p class="dates">Jun 2026 &ndash; Jan 2027</p>
+        <div>
+          <h3>Software Developer</h3>
+          <p class="company">BenchMatrix Pvt. Ltd.</p>
+          <ul>
+            <li>Developed full-stack features for a multi-tenant Governance, Risk and Compliance (GRC) SaaS platform using .NET 8 microservices and Angular 19, contributing to 15+ backend repositories and two Angular applications.</li>
+            <li>Extended the MySQL-based platform to support SQL Server, covering database provider selection, tenant migrations and login.</li>
+            <li>Built the initial version of an Issue Management microservice, including its database migrations, workflow integration and Angular screens.</li>
+            <li>Delivered risk, loss and key indicator features, including record linkages and audit logging.</li>
+            <li>Enhanced the dynamic form engine with multi-select and cascading field rules, and improved usability with search, filters, loading states and duplicate-submission prevention.</li>
           </ul>
         </div>
-        <div class="game-projects">
-          <article class="game-card">
-            <h3>Neon Drift</h3>
-            <p>A futuristic racing game built in Unity with custom shader effects and AI-powered opponents.</p>
-            <div class="game-tech">
-              <span>Unity</span>
-              <span>C#</span>
-              <span>HLSL</span>
-            </div>
-          </article>
-          <article class="game-card">
-            <h3>CyberHeist VR</h3>
-            <p>Virtual reality heist experience with hacking puzzles and stealth mechanics.</p>
-            <div class="game-tech">
-              <span>Unity</span>
-              <span>VR</span>
-              <span>Oculus</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section> -->
+      </article>
 
-    <section id="interactive" tabindex="0" aria-label="Interactive Games Section">
-      <h2>GET SOURCE CODES</h2>
-      <div class="games-container">
-        <!-- Password Cracker Game -->
-        <div class="game-box password-cracker">
-          <h3 class="glitch" data-text="PASSWORD CRACKER">PASSWORD CRACKER</h3>
-          <p>Crack the code to access classified project details. Each digit is between 0-9.</p>
-          
-          <div class="password-game">
-            <div class="password-display">
-              <input type="text" maxlength="1" class="password-digit" data-index="0">
-              <input type="text" maxlength="1" class="password-digit" data-index="1">
-              <input type="text" maxlength="1" class="password-digit" data-index="2">
-              <input type="text" maxlength="1" class="password-digit" data-index="3">
-            </div>
-            
-            <div class="password-feedback" id="password-feedback">Enter the 4-digit code</div>
-            
-            <div class="password-hints">
-              <div class="hint" id="hint1">Hint 1: The first digit is the number of major projects shown above</div>
-              <div class="hint" id="hint2">Hint 2: The second digit is half the third digit</div>
-              <div class="hint" id="hint3">Hint 3: The sum of all digits is 16</div>
-              <div class="hint" id="hint4">Hint 4: The fourth digit is 1 less than the first digit</div>
-            </div>
-            
-            <button id="check-password" class="neon-button">HACK SYSTEM</button>
-            
-            <div class="secret-content" id="secret-content">
-              <h4>ACCESS GRANTED: SOURCE CODE REPOSITORY</h4>
-              <p>Congratulations, you've successfully hacked into my GitHub repositories!</p>
-              <div class="github-links">
-                
-                
-                <div class="github-repo">
-                  <h5>Study Guardian App</h5>
-                  <a href="https://github.com/HadiyaKashif/AIES-CCP-Project/blob/main/RAG-Project/study_guardian.py" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-                
-                <div class="github-repo">
-                  <h5>Face Recognition Web App</h5>
-                  <a href="https://github.com/yasha-z/Face-identifier" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-                
-                <div class="github-repo">
-                  <h5>Customer Churn Prediction</h5>
-                  <a href="#" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-                
-                <div class="github-repo">
-                  <h5>Mental Health App</h5>
-                  <a href="#https://github.com/yasha-z/Mental-Health-DSA-Project" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-                
-                <div class="github-repo">
-                  <h5>AR Billboard</h5>
-                  <a href="#" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-
-                <div class="github-repo">
-                  <h5>Hostel Management System</h5>
-                  <a href="https://github.com/HadiyaKashif/Hostel-Management-System---WE-CCP" target="_blank" class="repo-link">
-                    <i class="github-icon"></i> View Source Code
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
+      <article class="job">
+        <p class="dates">Dec 2024 &ndash; Jun 2026</p>
+        <div>
+          <h3>Machine Learning Instructor</h3>
+          <p class="company">UTech Digital Education</p>
+          <ul>
+            <li>Taught beginner to advanced ML and deep learning courses to Pakistani and international students.</li>
+            <li>Developed curriculum and led hands-on projects using Python and TensorFlow.</li>
+          </ul>
         </div>
-        
-        <!-- Neural Network Simulation -->
-        <!-- <div class="game-box neural-sim">
-          <h3 class="glitch" data-text="NEURAL NETWORK TRAINER">NEURAL NETWORK TRAINER</h3>
-          <p>Train a simple neural network to recognize patterns by adjusting network parameters</p>
-          
-          <div class="neural-game">
-            <div class="neural-controls">
-              <div class="neural-param">
-                <label for="learning-rate">Learning Rate:</label>
-                <input type="range" id="learning-rate" min="1" max="10" value="5">
-                <span id="learning-rate-value">0.5</span>
-              </div>
-              
-              <div class="neural-param">
-                <label for="hidden-neurons">Hidden Neurons:</label>
-                <input type="range" id="hidden-neurons" min="2" max="12" value="6">
-                <span id="hidden-neurons-value">6</span>
-              </div>
-              
-              <div class="neural-param">
-                <label for="epochs">Training Epochs:</label>
-                <input type="range" id="epochs" min="10" max="100" step="10" value="50">
-                <span id="epochs-value">50</span>
-              </div>
-            </div>
-            
-            <div class="neural-visualization">
-              <canvas id="neural-canvas" width="400" height="300"></canvas>
-            </div>
-            
-            <div class="neural-info">
-              <div class="neural-metrics">
-                <div>Accuracy: <span id="accuracy">0%</span></div>
-                <div>Loss: <span id="loss">1.00</span></div>
-              </div>
-              <button id="train-network" class="neon-button">TRAIN NETWORK</button>
-            </div>
-            
-            <div class="neural-prediction">
-              <div class="prediction-title">Test Prediction:</div>
-              <div class="test-input">
-                <div class="input-grid" id="input-grid"></div>
-              </div>
-              <div class="prediction-result">
-                Classification: <span id="prediction-result">?</span>
-              </div>
-              <button id="run-prediction" class="neon-button">PREDICT</button>
-            </div>
-          </div>
-        </div> -->
-      </div>
+      </article>
+
+      <article class="job">
+        <p class="dates">Aug 2025 &ndash; Sep 2025</p>
+        <div>
+          <h3>Unity Developer Intern</h3>
+          <p class="company">IT Corp</p>
+          <ul>
+            <li>Developed Unity-based interactive experiences and contributed to XR project pipelines.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="dates">Sep 2023 &ndash; Oct 2023, May 2025 &ndash; Sep 2025</p>
+        <div>
+          <h3>Web Development Intern</h3>
+          <p class="company">Sync Interns</p>
+          <ul>
+            <li>Built responsive interfaces using React and Bootstrap.</li>
+            <li>Utilized Git and GitHub for version control and collaborative development.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="dates">Nov 2023 &ndash; Mar 2024</p>
+        <div>
+          <h3>Augmented Reality Software Developer</h3>
+          <p class="company">UTech Innovations</p>
+          <ul>
+            <li>Contributed to mobile AR app development using Unity, Vuforia, and ARCore with C# scripting.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="dates">Jun 2023 &ndash; Jun 2026</p>
+        <div>
+          <h3>2D Animation &amp; AR Instructor</h3>
+          <p class="company">UTech Digital Education</p>
+          <ul>
+            <li>Delivered 2D animation, AR, and Python-based ML training to students.</li>
+          </ul>
+        </div>
+      </article>
     </section>
 
-    <section id="contact" tabindex="0" aria-label="Contact Section">
-      <h2>CONTACT</h2>
-      <div class="contact-container">
-        <div class="contact-info">
-          <p>Want to collaborate on a project or discuss tech innovations? Reach out!</p>
-          
-          <div class="contact-links">
-            <a href="https://linkedin.com/in/yasha-ali-6295a7255" target="_blank" class="contact-link linkedin">
-              <i class="contact-icon linkedin-icon"></i>
-              LinkedIn
-            </a>
-            
-            <a href="https://github.com/yasha-z" target="_blank" class="contact-link github">
-              <i class="contact-icon github-icon"></i>
-              GitHub
-            </a>
-            
-            <a href="mailto:yasha.ali14@gmail.com" class="contact-link email">
-              <i class="contact-icon email-icon"></i>
-              Email
-            </a>
-          </div>
-        </div>
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Backend</dt><dd>C#, .NET 8, ASP.NET Core Web API, Entity Framework Core, LINQ, REST APIs, microservices, Flask</dd>
+        <dt>Frontend</dt><dd>Angular, TypeScript, JavaScript, React, React Native, Bootstrap</dd>
+        <dt>Databases</dt><dd>SQL Server, MySQL</dd>
+        <dt>AI and AR</dt><dd>Python, TensorFlow, PyTorch, OpenCV, Unity, Vuforia, ARCore</dd>
+        <dt>Tools</dt><dd>Git, GitHub, VS Code</dd>
+      </dl>
+    </section>
+
+    <section id="contact" class="card contact">
+      <h2>Contact</h2>
+      <p>I'm looking for a software developer role. Email is the best way to reach me.</p>
+      <div class="links">
+        <a class="btn" href="mailto:yasha.ali14@gmail.com">yasha.ali14@gmail.com</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    &copy; 2025 YASHA ALI &mdash; All rights reserved.
-  </footer>
-
-  <script src="assets/js/main.js"></script>
+  <footer class="wrap">&copy; 2027 Yasha Ali</footer>
 </body>
 </html>
-
